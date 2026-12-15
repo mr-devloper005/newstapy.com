@@ -121,11 +121,6 @@ export async function HomePageOverride() {
                       <p className="truncate text-sm font-medium text-white/92">
                         {grid[i]?.title || 'Your next press wire release goes here.'}
                       </p>
-                      <p className="text-xs text-white/50">
-                        {grid[i]?.publishedAt
-                          ? new Date(grid[i].publishedAt).toLocaleDateString(undefined, { month: 'short', day: 'numeric', year: 'numeric' })
-                          : 'No releases published yet'}
-                      </p>
                     </div>
                   </div>
                 ))}
@@ -219,11 +214,6 @@ export async function HomePageOverride() {
                       </span>
                     </div>
                     <div className="flex flex-1 flex-col p-4">
-                      <p className="text-[11px] font-medium uppercase tracking-wider text-muted-foreground">
-                        {post.publishedAt
-                          ? new Date(post.publishedAt).toLocaleDateString(undefined, { month: 'short', day: 'numeric', year: 'numeric' })
-                          : ''}
-                      </p>
                       <h3 className="mt-2 line-clamp-2 font-display text-base font-semibold leading-snug text-[var(--nt-plum)] group-hover:text-[var(--nt-burgundy)]">
                         {post.title}
                       </h3>
